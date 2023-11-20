@@ -3,7 +3,9 @@ This describes the steps I used to create a Vault Hunters 3 server running on a 
 
 ## Resources
 * Proxmox 8.0.4
-* Ubuntu Server 22.4.3 LTS (2 cores, 12GB memory)
+* Ubuntu Server 22.4.3 LTS 
+* * 2 cores, 12GB memory 
+* * I have given my server the IP address of 192.168.0.40 in this example.
 * OpenJDK 17
 * unzip
 * Minecraft 1.18.2
