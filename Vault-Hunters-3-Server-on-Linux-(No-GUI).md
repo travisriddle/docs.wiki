@@ -21,7 +21,8 @@ I decided to run all of my minecraft instances from the folder /mc. You can run 
 
 > `sudo mkdir /mc/mods` - This is where I keep the mod packs I copy over from my PC
 
-I also want run my instances with a dedicated user account. (-b / sets the home folder to /mc, -s sets the user shell to bash)
+I also want to run my instances with a dedicated user account. 
+(-b / sets the home folder to /mc, -s sets the user shell to bash)
 
 > `sudo useradd -b / -s /bin/bash mc`
 
