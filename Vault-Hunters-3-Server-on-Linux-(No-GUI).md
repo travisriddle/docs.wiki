@@ -13,9 +13,9 @@ Ubuntu 22.4.3 has been installed
 
 I decided to run all of my minecraft instances from /mc on the system. 
 
-`cd /`
+> `cd /`
 
-`mkdir mc`
+> `mkdir mc`
 
 I also want run my instances with a dedicated user account.
 
