@@ -24,7 +24,7 @@ I decided to run all of my minecraft instances from the folder /mc. You can run 
 I also want to run my instances with a dedicated user account. 
 
 
-> `sudo useradd -b / -s /bin/bash mc` - (-b / sets the home folder to /mc, -s sets the user shell to bash)
+> `sudo useradd -b / -s /bin/bash mc` - (-b / sets the home folder to /mc, -s sets the user shell to bash, mc is the user)
 
 > `sudo pw mc` - This sets the password for the mc user.
 
