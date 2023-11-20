@@ -72,7 +72,7 @@ As the mc user:
 
 > `rm run.bat` - We do not need this file on Linux
 
-> `./run.sh'
+> `./run.sh`
 
 > `vi eula.txt` - You can use _nano_ to edit the file instead of _vi_
 
@@ -89,7 +89,7 @@ Remove the # and update memory value to at least 8G of memory
 
 > `cd /mc/vaulthunters`
 
-> './run.sh --nogui`
+> `./run.sh --nogui`
 
 
 
