@@ -1,9 +1,9 @@
 # Description
-This describes the steps I used to create a Vault Hunters 3 server running on a Linux (Ubuntu) server without a GUI. On my system, the Linux server is virtualized using Proxmox. 
+This describes the steps I used to create a Vault Hunters 3 server running on a Linux (Ubuntu) server. While a Linux Desktop (GUI) is required to set up the server, it isn't required to run the serfer. On my system, the Ubuntu Linux server is virtualized using Proxmox. 
 
 ## Resources
 * Proxmox 8.0.4
-* Ubuntu Server 22.4.3 LTS
+* Ubuntu Server 22.4.3 LTS (2 cores, 12GB memory)
 * OpenJDK 17
 * unzip
 * Minecraft 1.18.2
