@@ -115,7 +115,7 @@ Stop the server:
 ![image](https://github.com/travisriddle/docs/assets/2999186/bfbd0217-3727-4eac-a1ee-509a1f825606)
 
 ### Download and extract the Vault Hunters server files
-Because CurseForge is the way they are, they want to show you ads and a bunch of ads and garbage links for stuff you don't want. This also makes it difficult to get an actual link to download the file directly, so I just download the file and copy it to my server.
+Because CurseForge is the way they are, they want to show you a bunch of ads and garbage links for stuff you don't want. This also makes it difficult to get an actual link to download the file directly, so I just download the file and copy it to my server.
 
 [Vault Hunters 3 Curse Forge Files](https://www.curseforge.com/minecraft/modpacks/vault-hunters-1-18-2/files)
 
@@ -131,9 +131,11 @@ Select Download
 
 This should start a download which saves to your default download location.
 
-Open Terminal and copy the file to your server
+Open Terminal and copy the file to your server (I am using a Windows 11 PC)
 
 > `scp C:\Users\travi\Downloads\Vault+Hunters+3rd+Edition-update-5_Server.zip 192.168.0.40:/mc/server`
+
+We will extract this file a little later on.
 
 ### Install CurseForge and Vault Hunters on the PC you will be playing from
 
@@ -144,17 +146,17 @@ I use the standalone app
 Search for Vault Hunters 3 and select Install
 ![image](https://github.com/travisriddle/docs/assets/2999186/6fe54822-1e01-4e48-8124-8dec71e003af)
 
-Once installation is complete, we need to copy some of the folders over to our server. I can find where your files are located by right clicking Vault Hunters and selecting Open Folder
+Once installation is complete, you will copy some of the folders over to your dedicated server. You can find where your files are located by right clicking Vault Hunters and selecting Open Folder
 
 ![image](https://github.com/travisriddle/docs/assets/2999186/a76845e1-a808-4df7-b008-3a56a40eb78d)
 
-Using terminal run this command to copy these five folder (config, defaultconfigs, mods, patchouli_books, scripts)
+Using terminal run this command to copy these five folders (config, defaultconfigs, mods, patchouli_books, scripts)
 
-> `scp ~/curseforge/config` mc@192.168.0.40:/mc/mods/
-> `scp ~/curseforge/defaultconfigs` mc@192.168.0.40:/mc/mods/
-> `scp ~/curseforge/mods` mc@192.168.0.40:/mc/mods/
-> `scp ~/curseforge/patchouli_books` mc@192.168.0.40:/mc/mods/
-> `scp ~/curseforge/scripts` mc@192.168.0.40:/mc/mods/
+> `scp ~/curseforge/config mc@192.168.0.40:/mc/mods/`
+> `scp ~/curseforge/defaultconfigs mc@192.168.0.40:/mc/mods/`
+> `scp ~/curseforge/mods mc@192.168.0.40:/mc/mods/`
+> `scp ~/curseforge/patchouli_books mc@192.168.0.40:/mc/mods/`
+> `scp ~/curseforge/scripts mc@192.168.0.40:/mc/mods/`
 
 ### Update your Minecraft instance with the Vault Hunters server files and folders
 
