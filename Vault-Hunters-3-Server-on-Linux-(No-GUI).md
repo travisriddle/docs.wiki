@@ -133,7 +133,7 @@ This should start a download which saves to your default download location.
 
 Open Terminal and copy the file to your server (I am using a Windows 11 PC)
 
-> `scp C:\Users\travi\Downloads\Vault+Hunters+3rd+Edition-update-5_Server.zip 192.168.0.40:/mc/server`
+> `scp C:\Users\travi\Downloads\Vault-Hunters-3rd-Edition-3.12.4-server-files.zip 192.168.0.40:/mc/server`
 
 We will extract this file a little later on.
 
