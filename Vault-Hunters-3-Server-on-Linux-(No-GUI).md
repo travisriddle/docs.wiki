@@ -1,5 +1,5 @@
 # Description
-This describes the steps I used to create a Vault Hunters 3 server running on a Linux (Ubuntu) server. While a Linux Desktop (GUI) is required to set up the server, it isn't required to run the serfer. On my system, the Ubuntu Linux server is virtualized using Proxmox. 
+This describes the steps I used to create a Vault Hunters 3 server running on a Ubuntu Linux server. While a Linux Desktop (GUI) is required to for part of the Curse Forge setup, it isn't required to run the server. On my system, the Ubuntu Linux server is virtualized using Proxmox. 
 
 ## Resources
 * Proxmox 8.0.4
