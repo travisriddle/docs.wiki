@@ -153,9 +153,13 @@ Once installation is complete, you will copy some of the folders over to your de
 Using terminal run this command to copy these five folders (config, defaultconfigs, mods, patchouli_books, scripts)
 
 > `scp ~/curseforge/config mc@192.168.0.40:/mc/mods/`
+
 > `scp ~/curseforge/defaultconfigs mc@192.168.0.40:/mc/mods/`
+
 > `scp ~/curseforge/mods mc@192.168.0.40:/mc/mods/`
+
 > `scp ~/curseforge/patchouli_books mc@192.168.0.40:/mc/mods/`
+
 > `scp ~/curseforge/scripts mc@192.168.0.40:/mc/mods/`
 
 ### Update your Minecraft instance with the Vault Hunters server files and folders
