@@ -35,11 +35,11 @@ Add my user to the mc group:
 
 Install Java 17
 
-> `apt install openjdk-17-jre -y`
+> `sudo apt install openjdk-17-jre -y`
 
 You will also want to install unzip for later use
 
-> `apt install unzip -y`
+> `sudo apt install unzip -y`
 
 Your linux system should be ready to go
 
@@ -49,7 +49,7 @@ In my opinion, this is the janky part of the install. To run Vault Hunters you n
 
 ### Install Java
 
-> `apt install openjdk-17-jre`
+> `sudo apt install openjdk-17-jre`
 
 ### Installing the Forge base system
 
@@ -67,7 +67,7 @@ Select Install server
 
 ![image](https://github.com/travisriddle/docs/assets/2999186/1f7a45ff-3931-4537-8dd8-f711c6b1dc22)
 
-This will be the foundation of your Vault Hunters 3 server. Copy this files from your Linux desktop to the dedicated server
+This will be the foundation of your Vault Hunters 3 server. Copy these files from your Linux desktop to the dedicated server
 
 > `scp -r /home/travis/vaulthunters/* 192.168.0.40:/mc/vaulthunters`
 
