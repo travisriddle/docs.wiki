@@ -74,12 +74,12 @@ As the mc user:
 
 > `./run.sh'
 
-> `vi eula.txt` - You can use nano to edit the file instead of vi
+> `vi eula.txt` - You can use _nano_ to edit the file instead of _vi_
 
 Change eula=true:
 ![image](https://github.com/travisriddle/docs/assets/2999186/80559f6b-3ee5-4ccb-98f3-d0d49bf258ed)
 
-> `vi user_jvm_args.txt` - You can use nano to edit the file instead of vi
+> `vi user_jvm_args.txt` - You can use _nano_ to edit the file instead of _vi_
 
 Remove the # and update memory value to at least 8G of memory
 
