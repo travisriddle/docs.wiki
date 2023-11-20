@@ -13,7 +13,7 @@ This describes the steps I used to create a Vault Hunters 3 server running on a 
 
 ## Prepare Linux environment
 
-I decided to run all of my minecraft instances from the folder /mc. You can run it from the home directory of a dedicated user if you like, or /opt/myfavoriteminecraftvaulthuntersinstallationlocation to keep root clean. You do you. I am going with /mc because I would like to add a couple of users to a group that has write permissions on my installation folder, and I don't care if / has one more folder for a dedicated system. In addition, I don't want to type /usr/local/mc or even /opt/mc.
+I decided to run all of my minecraft instances from the folder /mc. You can run it from the home directory of a dedicated user if you like, or /opt/myfavoriteminecraftvaulthuntersinstallationlocation to keep root clean. You do you. I am going with /mc because I would like to add a couple of users to a group that has write permissions on my installation folder, and I don't care if / has one more folder as this is a system dedicated to minecraft. In addition, I don't want to type /usr/local/mc or even /opt/mc.
 
 > `sudo mkdir -p /mc/vaulthunters`
 
