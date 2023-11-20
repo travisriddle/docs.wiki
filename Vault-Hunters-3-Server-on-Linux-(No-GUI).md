@@ -18,6 +18,8 @@ I also want run my instances with a dedicated user account. (-b / sets the home 
 
 > `sudo useradd -b / -s /bin/bash mc`
 
+> `sudo pw mc` - This sets the password for the mc user.
+
 Add group write permisions to my folder (the -R sets the permission recursively through the sub-folders)
 
 > `sudo chmod -R g+w /mc
@@ -58,9 +60,36 @@ Select Install server
 
 This will be the foundation of your Vault Hunters 3 server. Copy this files from your Linux desktop to the dedicated server
 
-> `scp -r /home/travis/vaulthunters 192.168.0.40:/mc/vaulthunters`
+> `scp -r /home/travis/vaulthunters/* 192.168.0.40:/mc/vaulthunters`
 
 We are all done with Linux Desktop 
 
 ### Prepare the Minecraft Server Instance
+
+As the mc user:
+
+> `cd /mc/vaulthunters`
+
+> `rm run.bat` - We do not need this file on Linux
+
+> `./run.sh'
+
+> `vi eula.txt` - You can use nano to edit the file instead of vi
+
+Change eula=true:
+![image](https://github.com/travisriddle/docs/assets/2999186/80559f6b-3ee5-4ccb-98f3-d0d49bf258ed)
+
+> `vi user_jvm_args.txt` - You can use nano to edit the file instead of vi
+
+Remove the # and update memory value to at least 8G of memory
+
+![image](https://github.com/travisriddle/docs/assets/2999186/e9db3f75-ac4e-48c5-853f-11517bac8d3e)
+
+### Start the Minecraft instance for the first time
+
+> `cd /mc/vaulthunters`
+
+> './run.sh --nogui`
+
+
 
