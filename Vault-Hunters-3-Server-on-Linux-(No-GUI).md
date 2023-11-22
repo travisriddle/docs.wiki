@@ -98,22 +98,6 @@ Remove the # and update memory value to at least 8G of memory
 
 ![image](https://github.com/travisriddle/docs/assets/2999186/e9db3f75-ac4e-48c5-853f-11517bac8d3e)
 
-### Start the Minecraft instance for the first time
-
-> `cd /mc/vaulthunters`
-
-> `./run.sh --nogui`
-
-Once the server is up and running you should see the following:
-
-![image](https://github.com/travisriddle/docs/assets/2999186/7644249a-9812-41cc-967f-b7c69fa71b21)
-
-Stop the server:
-
-> `stop`
-
-![image](https://github.com/travisriddle/docs/assets/2999186/bfbd0217-3727-4eac-a1ee-509a1f825606)
-
 ### Download and extract the Vault Hunters server files
 Because CurseForge is the way they are, they want to show you a bunch of ads and garbage links for stuff you don't want. This also makes it difficult to get an actual link to download the file directly, so I just download the file and copy it to my server.
 
@@ -187,7 +171,21 @@ The last step is to copy the folders from the mods directory (these are the fold
 
 > `cp -r /mc/mods/* /mc/vaulthunters`
 
-### Start your Vault Hunters 3 instance
+### Start your Vault Hunters 3 instance for the first time
+
+> `cd /mc/vaulthunters`
+
+> `./run.sh --nogui`
+
+Once the server is up and running you should see the following:
+
+![image](https://github.com/travisriddle/docs/assets/2999186/7644249a-9812-41cc-967f-b7c69fa71b21)
+
+Stop the server:
+
+> `stop`
+
+### Starting the Minecraft instance for regular use
 
 I like to use the screen command to start the instance. This way I can disconnect without shutting down the server.
 
