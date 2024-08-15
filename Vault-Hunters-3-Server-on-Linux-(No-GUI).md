@@ -76,7 +76,7 @@ This will be the foundation of your Vault Hunters 3 server. Copy these files fro
 
 We are all done with Linux Desktop 
 
-### Prepare the Minecraft Server Instance
+## Prepare the Minecraft Server Instance
 
 As the mc user:
 
