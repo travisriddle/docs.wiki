@@ -165,6 +165,7 @@ Copy the folders you uploaded from your PC.
 It is **important** to remove 2 mods that are client side only. If you do not remove these files, the server will not start.
 
 > `rm /mc/mods/mods/torohealth-1.18-forge-2.jar`
+
 > `rm /mc/mods/mods/LegendaryTooltips-1.18.2-1.3.1.jar`
 
 The last step is to copy the folders from the mods directory (these are the folders you copied from your PC)
