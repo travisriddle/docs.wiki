@@ -42,13 +42,14 @@ Ubuntu 22.04
 `sudo vi /etc/containerd/config.toml`
 
 ### Turn off swap
-* Immediately turn of swap<br>
+* Immediately turn off swap<br>
 `sudo swapoff -a`<br>
 * Modify fstab and comment out swap to prevent it from mounting on reboot<br>
 Example:<br>
 ![image](https://github.com/user-attachments/assets/c3500b2f-6318-4ab7-81b7-d485c503da9a)
 
 ### Restart conatinerd
+* Now that containerd is configured, we need to restart it to apply the new configuration
 `sudo systemctl restart containerd`
 
 ## Install Kubernetes Tools
